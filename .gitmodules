@@ -43,3 +43,6 @@
 [submodule "made/habit-tracker"]
 	path = made/habit-tracker
 	url = https://github.com/tomo-local/habit-tracker.git
+[submodule "made/calday"]
+	path = made/calday
+	url = https://github.com/tomo-local/calday.git
